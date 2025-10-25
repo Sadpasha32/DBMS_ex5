@@ -1,0 +1,13 @@
+spring:
+  cassandra:
+    contact-points: localhost
+    username: cassandra
+    password: cassandra
+    keyspace-name: my_keyspace
+    local-datacenter: datacenter1
+    port: 9042
+
+logging:
+  level:
+    org.springframework.data.cassandra: DEBUG
+    com.datastax.oss.driver: INFO
